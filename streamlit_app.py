@@ -43,6 +43,8 @@ ingredients_string = '' # this adds an empty string, which allows for converting
 if ingredients_list:
     for fruit_chosen in ingredients_list: 
         ingredients_string += fruit_chosen + ' '
+      
+
 
 # Insterting an SQL statement, so that values cam be put into the tables in the worksheet
 my_insert_stmt = """ 
@@ -61,5 +63,5 @@ if time_to_insert:
     st.success('Your Smoothie is ordered!', icon="✅")
 
  
-smoothiefroot_response = requests.get("(https://my.smoothiefroot.com/api/fruit/watermelon)")  
+smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon)")  
 sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
